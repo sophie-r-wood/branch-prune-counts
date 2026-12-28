@@ -1,0 +1,1 @@
+Streams a YAML proxy rule manifest in constant memory and prints summary counts of active versus prunable git branches.
