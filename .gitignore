@@ -1,0 +1,8 @@
+.DS_Store
+*.local
+*.log
+dist/
+.ruff_cache/
+.env
+tmp/
+.pytest_cache/
